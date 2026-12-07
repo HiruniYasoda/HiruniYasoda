@@ -19,14 +19,17 @@ CUSTOM_COLORS = {
     "HTML": "#f43f5e",
     "CSS": "#c084fc",
     "Ballerina": "#2dd4bf",
+    "Jupyter Notebook": "#fb923c",
     "Default": "#94a3b8",
 }
+
+# Languages/files you may want to hide from the chart
+IGNORED_LANGS = {"Makefile", "Dockerfile", "Shell", "Batchfile", "PowerShell"}
 
 def get_color(lang):
     return CUSTOM_COLORS.get(lang, CUSTOM_COLORS["Default"])
 
-def fetch_repos():
-    url = "https://api.github.com/user/repos?affiliation=owner&sort=pushed&per_page=20"
+def github_get(url):
     req = urllib.request.Request(
         url,
         headers={
@@ -37,7 +40,7 @@ def fetch_repos():
     with urllib.request.urlopen(req) as resp:
         return json.loads(resp.read().decode())
 
-def generate_svg(core_techs, top_langs):
+def generate_svg(core_techs, top_langs, repo_count):
     # --- LEFT CARD: CORE TECHNOLOGIES PILLS ---
     pills_svg = ""
     x_cursor = 24
@@ -59,6 +62,9 @@ def generate_svg(core_techs, top_langs):
         </g>
         """
         x_cursor += pill_w + 10
+
+    # Adjust card height dynamically if you have many tech pills
+    card_height = max(225, y_cursor + 52)
 
     # --- RIGHT CARD: DONUT CHART & LEGEND ---
     cx, cy, r = 85, 105, 42
@@ -92,19 +98,19 @@ def generate_svg(core_techs, top_langs):
         </g>
         """
 
-    svg = f"""<svg width="820" height="225" viewBox="0 0 820 225" fill="none" xmlns="http://www.w3.org/2000/svg">
+    svg = f"""<svg width="820" height="{card_height}" viewBox="0 0 820 {card_height}" fill="none" xmlns="http://www.w3.org/2000/svg">
   <!-- Left Card -->
-  <rect x="0.5" y="0.5" width="398" height="224" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="398" height="{card_height - 1}" rx="12" fill="#0d1117" stroke="#30363d"/>
   <text x="24" y="34" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">CORE TECHNOLOGIES</text>
   {pills_svg}
 
   <!-- Right Card -->
-  <rect x="414.5" y="0.5" width="405" height="224" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="414.5" y="0.5" width="405" height="{card_height - 1}" rx="12" fill="#0d1117" stroke="#30363d"/>
   <g transform="translate(414, 0)">
     {arcs_svg}
     <text x="{cx}" y="{cy + 4}" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">{len(top_langs)} langs</text>
     {legend_svg}
-    <text x="24" y="202" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Based on top 20 repos</text>
+    <text x="24" y="{card_height - 22}" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Based on {repo_count} repos</text>
   </g>
 </svg>
 """
@@ -113,19 +119,34 @@ def generate_svg(core_techs, top_langs):
         f.write(svg)
 
 if __name__ == "__main__":
-    repos = fetch_repos()
-    counts = {}
-    total = 0
-    for repo in repos:
-        if not repo.get("fork") and repo.get("language"):
-            lang = repo["language"]
-            counts[lang] = counts.get(lang, 0) + 1
-            total += 1
+    # Fetch both owned AND collaborator repos (public + private)
+    repos = github_get("https://api.github.com/user/repos?affiliation=owner,collaborator&sort=pushed&per_page=100")
+    
+    lang_bytes = {}
+    scanned_repos = 0
 
-    sorted_langs = sorted(counts.items(), key=lambda x: x[1], reverse=True)
+    for repo in repos:
+        # Skip forks unless you want forked repos included too
+        if repo.get("fork"):
+            continue
+        
+        scanned_repos += 1
+        # Fetch full language breakdown (in bytes) for every repo
+        repo_langs = github_get(repo["languages_url"])
+        for lang, bytes_count in repo_langs.items():
+            if lang not in IGNORED_LANGS:
+                lang_bytes[lang] = lang_bytes.get(lang, 0) + bytes_count
+
+    total_bytes = sum(lang_bytes.values()) or 1
+    sorted_langs = sorted(lang_bytes.items(), key=lambda x: x[1], reverse=True)
+
+    # All detected languages go into Core Technologies pills
     core_techs = [name for name, _ in sorted_langs]
+
+    # Top 5 languages by code volume go into the Donut Chart
     top_langs = [
-        {"name": name, "percentage": round((count / total) * 100)}
-        for name, count in sorted_langs[:5]
+        {"name": name, "percentage": max(1, round((b / total_bytes) * 100))}
+        for name, b in sorted_langs[:5]
     ]
-    generate_svg(core_techs, top_langs)
+
+    generate_svg(core_techs, top_langs, scanned_repos)
