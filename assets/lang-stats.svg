@@ -4,24 +4,66 @@
   <text x="24" y="34" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">CORE TECHNOLOGIES</text>
   
         <g transform="translate(24, 58)">
-          <rect width="109.0" height="26" rx="13" fill="#facc15" fill-opacity="0.14" stroke="#facc15" stroke-opacity="0.45" stroke-width="1"/>
-          <circle cx="13" cy="13" r="4" fill="#facc15"/>
-          <text x="24" y="17" fill="#facc15" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">JavaScript</text>
-        </g>
-        
-        <g transform="translate(143.0, 58)">
           <rect width="109.0" height="26" rx="13" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1"/>
           <circle cx="13" cy="13" r="4" fill="#a855f7"/>
           <text x="24" y="17" fill="#a855f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">TypeScript</text>
         </g>
         
-        <g transform="translate(262.0, 58)">
+        <g transform="translate(143.0, 58)">
+          <rect width="56.5" height="26" rx="13" fill="#818cf8" fill-opacity="0.14" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1"/>
+          <circle cx="13" cy="13" r="4" fill="#818cf8"/>
+          <text x="24" y="17" fill="#818cf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">PHP</text>
+        </g>
+        
+        <g transform="translate(209.5, 58)">
+          <rect width="56.5" height="26" rx="13" fill="#c084fc" fill-opacity="0.14" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1"/>
+          <circle cx="13" cy="13" r="4" fill="#c084fc"/>
+          <text x="24" y="17" fill="#c084fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">CSS</text>
+        </g>
+        
+        <g transform="translate(24, 94)">
+          <rect width="109.0" height="26" rx="13" fill="#facc15" fill-opacity="0.14" stroke="#facc15" stroke-opacity="0.45" stroke-width="1"/>
+          <circle cx="13" cy="13" r="4" fill="#facc15"/>
+          <text x="24" y="17" fill="#facc15" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">JavaScript</text>
+        </g>
+        
+        <g transform="translate(143.0, 94)">
           <rect width="49.0" height="26" rx="13" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
           <circle cx="13" cy="13" r="4" fill="#10b981"/>
           <text x="24" y="17" fill="#10b981" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">C#</text>
         </g>
         
-        <g transform="translate(24, 94)">
+        <g transform="translate(202.0, 94)">
+          <rect width="71.5" height="26" rx="13" fill="#94a3b8" fill-opacity="0.14" stroke="#94a3b8" stroke-opacity="0.45" stroke-width="1"/>
+          <circle cx="13" cy="13" r="4" fill="#94a3b8"/>
+          <text x="24" y="17" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Blade</text>
+        </g>
+        
+        <g transform="translate(24, 130)">
+          <rect width="154.0" height="26" rx="13" fill="#fb923c" fill-opacity="0.14" stroke="#fb923c" stroke-opacity="0.45" stroke-width="1"/>
+          <circle cx="13" cy="13" r="4" fill="#fb923c"/>
+          <text x="24" y="17" fill="#fb923c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Jupyter Notebook</text>
+        </g>
+        
+        <g transform="translate(188.0, 130)">
+          <rect width="101.5" height="26" rx="13" fill="#2dd4bf" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1"/>
+          <circle cx="13" cy="13" r="4" fill="#2dd4bf"/>
+          <text x="24" y="17" fill="#2dd4bf" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Ballerina</text>
+        </g>
+        
+        <g transform="translate(24, 166)">
+          <rect width="71.5" height="26" rx="13" fill="#94a3b8" fill-opacity="0.14" stroke="#94a3b8" stroke-opacity="0.45" stroke-width="1"/>
+          <circle cx="13" cy="13" r="4" fill="#94a3b8"/>
+          <text x="24" y="17" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Bicep</text>
+        </g>
+        
+        <g transform="translate(105.5, 166)">
+          <rect width="64.0" height="26" rx="13" fill="#f43f5e" fill-opacity="0.14" stroke="#f43f5e" stroke-opacity="0.45" stroke-width="1"/>
+          <circle cx="13" cy="13" r="4" fill="#f43f5e"/>
+          <text x="24" y="17" fill="#f43f5e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">HTML</text>
+        </g>
+        
+        <g transform="translate(179.5, 166)">
           <rect width="64.0" height="26" rx="13" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1"/>
           <circle cx="13" cy="13" r="4" fill="#f59e0b"/>
           <text x="24" y="17" fill="#f59e0b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Java</text>
@@ -33,55 +75,67 @@
   <g transform="translate(414, 0)">
     
         <circle cx="85" cy="105" r="42" fill="transparent"
-                stroke="#facc15" stroke-width="14"
-                stroke-dasharray="139.86 263.89"
+                stroke="#a855f7" stroke-width="14"
+                stroke-dasharray="194.59 263.89"
                 stroke-dashoffset="-0.00"
                 transform="rotate(-90 85 105)"/>
         
         <circle cx="85" cy="105" r="42" fill="transparent"
-                stroke="#a855f7" stroke-width="14"
-                stroke-dasharray="87.08 263.89"
-                stroke-dashoffset="-139.86"
+                stroke="#818cf8" stroke-width="14"
+                stroke-dasharray="26.66 263.89"
+                stroke-dashoffset="-194.59"
+                transform="rotate(-90 85 105)"/>
+        
+        <circle cx="85" cy="105" r="42" fill="transparent"
+                stroke="#c084fc" stroke-width="14"
+                stroke-dasharray="21.32 263.89"
+                stroke-dashoffset="-221.24"
+                transform="rotate(-90 85 105)"/>
+        
+        <circle cx="85" cy="105" r="42" fill="transparent"
+                stroke="#facc15" stroke-width="14"
+                stroke-dasharray="15.99 263.89"
+                stroke-dashoffset="-242.57"
                 transform="rotate(-90 85 105)"/>
         
         <circle cx="85" cy="105" r="42" fill="transparent"
                 stroke="#10b981" stroke-width="14"
-                stroke-dasharray="18.47 263.89"
-                stroke-dashoffset="-226.95"
+                stroke-dasharray="5.33 263.89"
+                stroke-dashoffset="-258.56"
                 transform="rotate(-90 85 105)"/>
         
-        <circle cx="85" cy="105" r="42" fill="transparent"
-                stroke="#f59e0b" stroke-width="14"
-                stroke-dasharray="18.47 263.89"
-                stroke-dashoffset="-245.42"
-                transform="rotate(-90 85 105)"/>
-        
-    <text x="85" y="109" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">4 langs</text>
+    <text x="85" y="109" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">5 langs</text>
     
         <g transform="translate(165, 54)">
-          <circle cx="6" cy="-4" r="5" fill="#facc15"/>
-          <text x="18" y="0" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">JavaScript</text>
-          <text x="200" y="0" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">53%</text>
+          <circle cx="6" cy="-4" r="5" fill="#a855f7"/>
+          <text x="18" y="0" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">TypeScript</text>
+          <text x="200" y="0" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">73%</text>
         </g>
         
         <g transform="translate(165, 78)">
-          <circle cx="6" cy="-4" r="5" fill="#a855f7"/>
-          <text x="18" y="0" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">TypeScript</text>
-          <text x="200" y="0" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">33%</text>
+          <circle cx="6" cy="-4" r="5" fill="#818cf8"/>
+          <text x="18" y="0" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">PHP</text>
+          <text x="200" y="0" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">10%</text>
         </g>
         
         <g transform="translate(165, 102)">
-          <circle cx="6" cy="-4" r="5" fill="#10b981"/>
-          <text x="18" y="0" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">C#</text>
-          <text x="200" y="0" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">7%</text>
+          <circle cx="6" cy="-4" r="5" fill="#c084fc"/>
+          <text x="18" y="0" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">CSS</text>
+          <text x="200" y="0" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">8%</text>
         </g>
         
         <g transform="translate(165, 126)">
-          <circle cx="6" cy="-4" r="5" fill="#f59e0b"/>
-          <text x="18" y="0" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Java</text>
-          <text x="200" y="0" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">7%</text>
+          <circle cx="6" cy="-4" r="5" fill="#facc15"/>
+          <text x="18" y="0" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">JavaScript</text>
+          <text x="200" y="0" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">6%</text>
         </g>
         
-    <text x="24" y="202" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Based on top 20 repos</text>
+        <g transform="translate(165, 150)">
+          <circle cx="6" cy="-4" r="5" fill="#10b981"/>
+          <text x="18" y="0" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">C#</text>
+          <text x="200" y="0" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">2%</text>
+        </g>
+        
+    <text x="24" y="203" fill="#6e7681" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Based on 23 repos</text>
   </g>
 </svg>
