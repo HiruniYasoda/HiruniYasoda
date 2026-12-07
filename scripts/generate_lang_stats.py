@@ -14,14 +14,18 @@ CUSTOM_COLORS = {
     "Java": "#f59e0b",
     "PHP": "#818cf8",
     "C#": "#10b981",
-    "C": "#6b7280",
-    "C++": "#ec4899",
+    "Node.js": "#22c55e",
+    "Next.js": "#e2e8f0",
+    "React": "#38bdf8",
+    "Spring Boot": "#4ade80",
     "HTML": "#f43f5e",
     "CSS": "#c084fc",
     "Ballerina": "#2dd4bf",
-    "Jupyter Notebook": "#fb923c",
     "Default": "#94a3b8",
 }
+
+# Frameworks & runtimes that GitHub's language detector doesn't separate
+EXTRA_TECHS = ["Node.js", "Next.js", "React", "Spring Boot"]
 
 # Languages/files you may want to hide from the chart
 IGNORED_LANGS = {"Makefile", "Dockerfile", "Shell", "Batchfile", "PowerShell"}
