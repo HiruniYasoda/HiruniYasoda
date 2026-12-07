@@ -81,3 +81,7 @@
   <li><samp><b>Video Resume:</b> <a href="https://www.youtube.com">YouTube Showcase</a></samp></li>
   <li><samp><b>Community &amp; Arts:</b> Team Idea Igniters (Hackathon Finalist &amp; Runner-Up); Visharada in Violin Performance.</samp></li>
 </ul>
+
+<p align="center">
+  <img src="./assets/lang-stats.svg" alt="Core Technologies and Top Languages" width="100%" />
+</p>
