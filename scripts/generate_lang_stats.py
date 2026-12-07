@@ -144,9 +144,10 @@ if __name__ == "__main__":
     total_bytes = sum(lang_bytes.values()) or 1
     sorted_langs = sorted(lang_bytes.items(), key=lambda x: x[1], reverse=True)
 
-    # All detected languages go into Core Technologies pills
-    core_techs = [name for name, _ in sorted_langs]
-
+    # Merge GitHub-detected languages with your frameworks
+    detected = [name for name, _ in sorted_langs]
+    core_techs = list(dict.fromkeys(detected + EXTRA_TECHS))
+    
     # Top 5 languages by code volume go into the Donut Chart
     top_langs = [
         {"name": name, "percentage": max(1, round((b / total_bytes) * 100))}
